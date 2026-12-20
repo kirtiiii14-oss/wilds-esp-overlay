@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35027.167
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WildsOverlay.Host", "src\Host\WildsOverlay.Host.csproj", "{A1B2C3D4-0001-4000-9000-000000000001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WildsOverlay.Contracts", "src\Contracts\WildsOverlay.Contracts.csproj", "{A1B2C3D4-0002-4000-9000-000000000002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WildsOverlay.Infrastructure", "src\Infrastructure\WildsOverlay.Infrastructure.csproj", "{A1B2C3D4-0003-4000-9000-000000000003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WildsOverlay.PluginLoader", "src\PluginLoader\WildsOverlay.PluginLoader.csproj", "{A1B2C3D4-0004-4000-9000-000000000004}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Plugin.EspCore", "src\Plugins\EspCore\Plugin.EspCore.csproj", "{A1B2C3D4-0005-4000-9000-000000000005}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Plugin.MonsterRadar", "src\Plugins\MonsterRadar\Plugin.MonsterRadar.csproj", "{A1B2C3D4-0006-4000-9000-000000000006}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WildsOverlay.Tests", "tests\WildsOverlay.Tests\WildsOverlay.Tests.csproj", "{A1B2C3D4-0007-4000-9000-000000000007}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+EndGlobal

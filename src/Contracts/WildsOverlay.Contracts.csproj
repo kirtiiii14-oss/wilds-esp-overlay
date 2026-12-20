@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>WildsOverlay.Contracts</AssemblyName>
+    <RootNamespace>WildsOverlay.Contracts</RootNamespace>
+  </PropertyGroup>
+</Project>

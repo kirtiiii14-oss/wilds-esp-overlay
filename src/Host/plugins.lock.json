@@ -1,0 +1,8 @@
+{
+  "game": "MonsterHunterWilds",
+  "gameVersion": "1.0.4.0",
+  "plugins": [
+    { "id": "esp.core", "assembly": "Plugin.EspCore.dll", "version": "0.9.4" },
+    { "id": "radar.monster", "assembly": "Plugin.MonsterRadar.dll", "version": "0.9.2" }
+  ]
+}

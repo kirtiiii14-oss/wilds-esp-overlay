@@ -1,0 +1,15 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Platforms>x64</Platforms>
+    <Version>0.9.4</Version>
+    <Authors>wilds-esp-overlay contributors</Authors>
+    <Product>Wilds ESP Overlay</Product>
+    <RepositoryUrl>https://github.com/wilds-esp-overlay/wilds-esp-overlay</RepositoryUrl>
+    <Company>wilds-esp-overlay</Company>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <AssemblyName>WildsOverlay.PluginLoader</AssemblyName>
+    <RootNamespace>WildsOverlay.PluginLoader</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Contracts\WildsOverlay.Contracts.csproj" />
+  </ItemGroup>
+</Project>

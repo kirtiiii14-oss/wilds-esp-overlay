@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <AssemblyName>WildsOverlay.Host</AssemblyName>
+    <RootNamespace>WildsOverlay.Host</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Contracts\WildsOverlay.Contracts.csproj" />
+    <ProjectReference Include="..\Infrastructure\WildsOverlay.Infrastructure.csproj" />
+    <ProjectReference Include="..\PluginLoader\WildsOverlay.PluginLoader.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="plugins.lock.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
